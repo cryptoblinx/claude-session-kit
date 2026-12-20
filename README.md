@@ -45,7 +45,7 @@ Paths can be overridden with `--mcp-file`, `--parked-file`, `--backups`, or the 
 }
 ```
 
-`-I -S` matters on Windows: it skips site and user-site processing and cut startup from about 4 s to about 0.6 s in our measurements.
+`-I -S` matters on Windows: it skips site and user-site processing and cut interpreter startup from about 2 s to about 0.17 s in our measurements.
 
 ### Example output
 
