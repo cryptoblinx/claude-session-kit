@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.bak
+*.tmp
+.venv/
+var/
+*.log
+.idea/
+.vscode/
+logs/
+.claude/

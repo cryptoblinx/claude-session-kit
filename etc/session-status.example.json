@@ -1,0 +1,9 @@
+{
+  "docker": true,
+  "checks": [
+    { "name": "Web app", "port": 3000, "hint": "the local site and its API are unavailable" },
+    { "name": "Database", "port": 5432, "hint": "anything that stores data will fail" },
+    { "name": "Ollama", "port": 11434, "hint": "local embeddings and local models are unavailable" },
+    { "name": "RAM monitor", "process": "ram-monitor.exe" }
+  ]
+}
